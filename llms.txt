@@ -1,0 +1,27 @@
+# SkyRecall: Part 107 Prep
+
+> iPhone and iPad study app for the FAA Part 107 remote pilot knowledge test (UAG): 553 practice questions with explanations, a timed practice exam, mistake review, streaks and progress tracking. Independent study aid, not affiliated with the FAA.
+
+## Facts
+
+- Publisher: Dmitrii Gorbunov (independent developer)
+- Platform: iOS (iPhone and iPad)
+- Price: free download with 25 practice questions; full 553-question bank $4.99 one-time in-app purchase; no subscription, no account
+- App Store: https://apps.apple.com/us/app/id6835669096
+- App page: https://instinct-testprep.github.io/skyrecall/
+- Support: d@gorbunov.me, https://instinct-testprep.github.io/skyrecall/support.html
+- Privacy policy: https://instinct-testprep.github.io/skyrecall/privacy.html
+
+## About the FAA Part 107 exam
+
+- Official name: Unmanned Aircraft General - Small (UAG), FAA test code UAG
+- Format: 60 multiple-choice questions, 2 hours, in person at an FAA-approved testing center
+- Passing score: 70%
+- Fee: approximately $175, set and collected by the testing center (vendor: PSI, faa.psiexams.com)
+- Booking requires an FAA Tracking Number from IACRA first
+- Source: FAA Airman Knowledge Testing Matrix (September 25, 2026), https://www.faa.gov/training_testing/testing/testing_matrix
+
+## What SkyRecall is not
+
+- Not the real test, does not promise a passing score
+- Not produced, endorsed or approved by the FAA
