@@ -30,3 +30,4 @@
 
 - How to get a Part 107 drone pilot certificate: https://instinct-testprep.github.io/skyrecall/how-to-get-part-107-certificate.html
 - What the Part 107 test covers: https://instinct-testprep.github.io/skyrecall/part-107-test-topics.html
+- [Part 107 Airspace Authorization and LAANC Explained](https://instinct-testprep.github.io/skyrecall/part-107-airspace-authorization-laanc.html)
