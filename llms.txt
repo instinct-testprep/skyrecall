@@ -36,3 +36,4 @@
 - [Part 107 Remote Pilot in Command: Responsibilities](https://instinct-testprep.github.io/skyrecall/part-107-remote-pilot-in-command-responsibilities.html)
 - [Part 107 Preflight Assessment, Restricted Areas and Airport Traffic](https://instinct-testprep.github.io/skyrecall/part-107-preflight-assessment-restricted-areas-airports.html)
 - [Part 107 Weather: How to Read a METAR and a TAF](https://instinct-testprep.github.io/skyrecall/part-107-weather-metar-taf.html)
+- [Part 107 Airspace Classes: Where You Can Fly a Drone](https://instinct-testprep.github.io/skyrecall/part-107-airspace-classes.html)
