@@ -38,3 +38,4 @@
 - [Part 107 Weather: How to Read a METAR and a TAF](https://instinct-testprep.github.io/skyrecall/part-107-weather-metar-taf.html)
 - [Part 107 Airspace Classes: Where You Can Fly a Drone](https://instinct-testprep.github.io/skyrecall/part-107-airspace-classes.html)
 - [How to Read a Sectional Chart for the Part 107 Test](https://instinct-testprep.github.io/skyrecall/part-107-sectional-charts.html)
+- [Part 107 Loading and Performance: Weight, Density Altitude and Wind](https://instinct-testprep.github.io/skyrecall/part-107-weight-balance-performance.html)
